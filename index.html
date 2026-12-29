@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111418">
+  <title>Gueros Mobile Service | Mobile Mechanic in San Antonio, TX</title>
+  <meta name="description" content="Mobile auto mechanic and diagnostics serving up to 50 miles around San Antonio, TX. $50 Diagnostic Special. Text or call Jose at 726-437-5004.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&family=Spline+Sans+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <span class="header-location">San Antonio, TX</span>
+        <nav class="header-nav" aria-label="Primary left">
+          <a href="#services" class="header-nav-link">Services</a>
+          <a href="#how-it-works" class="header-nav-link">How It Works</a>
+        </nav>
+      </div>
+
+      <a href="index.html" class="header-logo-link" aria-label="Gueros Mobile Service home">
+        <img
+          src="assets/gueros-logo.png"
+          alt="Gueros Mobile Service"
+          width="327"
+          height="360"
+          fetchpriority="high"
+          class="header-logo"
+        >
+      </a>
+
+      <div class="header-right">
+        <nav class="header-nav" aria-label="Primary right">
+          <a href="about.html" class="header-nav-link">About &amp; Our Work</a>
+          <a href="#quote" class="header-nav-link">Get a Quote</a>
+        </nav>
+        <a href="sms:7264375004" class="btn btn-primary btn-compact header-cta tabular">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Text 726-437-5004</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open menu"
+        >
+          <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile menu" inert>
+      <div class="mobile-nav-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link" aria-current="page">Home</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About &amp; Our Work</a></li>
+          <li><a href="#quote" class="mobile-nav-link">Get a Quote</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero dark-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            Mobile Mechanic &amp; Diagnostics.
+            <span class="hero-title-accent">We Come to You.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Skip the tow truck and shop wait. We fix cars and trucks at your home, job site, or wherever you’re parked.
+          </p>
+          <div class="hero-actions">
+            <a href="sms:7264375004" class="btn btn-primary btn-stacked tabular">
+              <span class="btn-stacked-main">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                <span>Text for a Quote</span>
+              </span>
+              <span class="btn-stacked-sub">726-437-5004</span>
+            </a>
+            <a href="tel:7264375004" class="btn btn-secondary-light tabular">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Call 726-437-5004</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="offer-card" aria-label="$50 Diagnostic Special">
+          <div class="offer-header">
+            <span class="offer-eyebrow tabular">$50 Diagnostic Special</span>
+            <svg class="icon-lg offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <p class="offer-text">
+            Full trouble-code scan and hands-on inspection at your driveway. Find out what’s actually wrong before you spend money on parts.
+          </p>
+          <div class="offer-footer">
+            <span class="offer-location">San Antonio, TX</span>
+            <a href="tel:7264375004" class="offer-phone tabular">726-437-5004</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Service Area Strip -->
+    <section class="service-strip" aria-label="Service highlights">
+      <div class="container">
+        <ul class="strip-list">
+          <li class="strip-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Up to 50 miles around San Antonio</span>
+          </li>
+          <li class="strip-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Home, Work, or Roadside Service</span>
+          </li>
+          <li class="strip-item">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="1" x2="12" y2="23"></line>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            <span>Straight Price Over Phone or Text</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section-white">
+      <div class="container">
+        <h2 class="section-heading">How It Works</h2>
+        <ol class="steps-grid">
+          <li class="step-card" data-reveal style="--reveal-delay: 0ms">
+            <div class="step-title-row">
+              <svg class="icon-lg step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <h3 class="step-title tabular">1. Text or Call (726-437-5004)</h3>
+            </div>
+            <p class="step-desc">Tell Jose what’s going on or what maintenance you need.</p>
+          </li>
+          <li class="step-card" data-reveal style="--reveal-delay: 70ms">
+            <div class="step-title-row">
+              <svg class="icon-lg step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <h3 class="step-title">2. Get a Price Over the Phone</h3>
+            </div>
+            <p class="step-desc">Upfront quote or flat $50 diagnostic, no hidden fees.</p>
+          </li>
+          <li class="step-card" data-reveal style="--reveal-delay: 140ms">
+            <div class="step-title-row">
+              <svg class="icon-lg step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+              <h3 class="step-title">3. We Come to You</h3>
+            </div>
+            <p class="step-desc">Up to 50 miles around San Antonio, home, job site, or wherever you’re parked.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-muted">
+      <div class="container">
+        <h2 class="section-heading">What We Work On</h2>
+        <div class="services-grid">
+          <article class="service-card" data-reveal style="--reveal-delay: 0ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Oil Changes</h3>
+              <p class="service-desc">Conventional or full synthetic oil and filter swap.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 45ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M12 3v3"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Brakes</h3>
+              <p class="service-desc">Pads, rotors, calipers, and brake fluid checks.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 90ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Tune-Ups</h3>
+              <p class="service-desc">Spark plugs, coils, filters, and rough-idle fixes.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 135ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="18" height="10" rx="2"></rect>
+              <path d="M8 7V5h8v2M12 11v2"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Check Engine Light &amp; Diagnostics</h3>
+              <p class="service-desc">Computer scan plus hands-on troubleshooting.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 180ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="7" width="16" height="10" rx="2"></rect>
+              <line x1="22" y1="11" x2="22" y2="13"></line>
+              <line x1="7" y1="12" x2="13" y2="12"></line>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Electrical</h3>
+              <p class="service-desc">Starters, alternators, batteries, and wiring issues.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 225ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12h16M7 6v12M17 6v12"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Suspension</h3>
+              <p class="service-desc">Shocks, struts, hubs, bearings, and control arms.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 270ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">Cooling System</h3>
+              <p class="service-desc">Radiators, water pumps, thermostats, and leaks.</p>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--reveal-delay: 315ms">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <div class="service-text">
+              <h3 class="service-title">AC &amp; Heating</h3>
+              <p class="service-desc">Cold air diagnostics, compressors, and heater repairs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Jose & Recent Work Preview -->
+    <section id="about" class="section-white">
+      <div class="container jose-preview-grid">
+        <div class="jose-bio-card" data-reveal style="--reveal-delay: 0ms">
+          <div class="photo-placeholder photo-placeholder-compact" role="img" aria-label="Placeholder for Jose’s photo">
+            <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Jose’s Photo</span>
+            <span class="photo-placeholder-sub">Add portrait here</span>
+          </div>
+          <div class="jose-bio-content">
+            <h2 class="jose-bio-title">Meet Jose &amp; Our Work</h2>
+            <p class="jose-bio-text">
+              Local mobile mechanic work with zero shop markup. Jose brings diagnostic tools and hands-on repair straight to your driveway, apartment lot, or job site.
+            </p>
+            <div>
+              <a href="about.html" class="btn btn-outline-dark btn-compact">
+                <span>Meet Jose &amp; See All Recent Work</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="recent-preview-wrap">
+          <h3 class="recent-preview-title">Recent Jobs</h3>
+          <div class="recent-preview-grid">
+            <figure class="gallery-item" data-reveal style="--reveal-delay: 60ms">
+              <div class="gallery-img-wrap">
+                <img
+                  src="assets/work-4.jpg"
+                  alt="Rear brake pads and new rotor swap done on site"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  class="gallery-img"
+                >
+              </div>
+              <figcaption class="gallery-caption">Brake Pad &amp; Rotor Swap</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-reveal style="--reveal-delay: 120ms">
+              <div class="gallery-img-wrap">
+                <img
+                  src="assets/work-3.jpg"
+                  alt="New wheel hub bearing and backing plate installed at the customer’s driveway"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  class="gallery-img"
+                >
+              </div>
+              <figcaption class="gallery-caption">Wheel Hub Bearing</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-reveal style="--reveal-delay: 180ms">
+              <div class="gallery-img-wrap">
+                <img
+                  src="assets/work-1.jpg"
+                  alt="Oil pan gasket replacement on a classic Chevy truck right in the owner’s garage"
+                  width="960"
+                  height="1280"
+                  loading="lazy"
+                  class="gallery-img"
+                >
+              </div>
+              <figcaption class="gallery-caption">Oil Pan Gasket Job</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews (Placeholders — replace with Jose's real reviews) -->
+    <section id="reviews" class="section-muted">
+      <div class="container">
+        <h2 class="section-heading">What San Antonio Drivers Say</h2>
+        <p class="section-lead">Real customer reviews from drivers across the San Antonio area.</p>
+
+        <div class="reviews-grid">
+          <!-- PASTE REAL REVIEW #1 HERE -->
+          <article class="review-card" data-reveal style="--reveal-delay: 0ms">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="review-quote">
+              “Customer review #1 — drop in Jose’s real customer quote here.”
+            </blockquote>
+            <div class="review-meta">
+              <span class="review-author">Customer Name · San Antonio, TX</span>
+              <span class="review-job">Service / Job Type</span>
+            </div>
+          </article>
+
+          <!-- PASTE REAL REVIEW #2 HERE -->
+          <article class="review-card" data-reveal style="--reveal-delay: 70ms">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="review-quote">
+              “Customer review #2 — drop in Jose’s real customer quote here.”
+            </blockquote>
+            <div class="review-meta">
+              <span class="review-author">Customer Name · San Antonio, TX</span>
+              <span class="review-job">Service / Job Type</span>
+            </div>
+          </article>
+
+          <!-- PASTE REAL REVIEW #3 HERE -->
+          <article class="review-card" data-reveal style="--reveal-delay: 140ms">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <blockquote class="review-quote">
+              “Customer review #3 — drop in Jose’s real customer quote here.”
+            </blockquote>
+            <div class="review-meta">
+              <span class="review-author">Customer Name · San Antonio, TX</span>
+              <span class="review-job">Service / Job Type</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get a Quote Form -->
+    <section id="quote" class="section-white">
+      <div class="container quote-grid">
+        <div>
+          <h2 class="section-heading">Get a Quick Quote</h2>
+          <p class="section-lead">
+            Send over your vehicle and what it’s doing. Jose will text or call you back with a straight price.
+          </p>
+          <div class="quote-info-box" data-reveal style="--reveal-delay: 0ms">
+            <a href="sms:7264375004" class="quote-phone-link tabular">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>726-437-5004</span>
+            </a>
+            <p class="quote-info-note">
+              Serving up to 50 miles around San Antonio. Home, apartment lot, office, or roadside.
+            </p>
+          </div>
+        </div>
+
+        <form id="quote-form" class="quote-form" data-reveal style="--reveal-delay: 90ms" novalidate>
+          <div class="form-row-two">
+            <div class="form-field">
+              <label for="quote-name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="quote-name"
+                name="name"
+                autocomplete="name"
+                aria-describedby="err-name"
+                placeholder="Marco Reyes…"
+                class="form-input"
+              >
+              <p id="err-name" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="quote-phone" class="form-label">Phone Number</label>
+              <input
+                type="tel"
+                id="quote-phone"
+                name="phone"
+                inputmode="tel"
+                autocomplete="tel"
+                spellcheck="false"
+                aria-describedby="err-phone"
+                placeholder="210-555-0199…"
+                class="form-input tabular"
+              >
+              <p id="err-phone" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="quote-vehicle" class="form-label">Vehicle (Year, Make, Model)</label>
+            <input
+              type="text"
+              id="quote-vehicle"
+              name="vehicle"
+              autocomplete="off"
+              aria-describedby="err-vehicle"
+              placeholder="2018 Ford F-150…"
+              class="form-input"
+            >
+            <p id="err-vehicle" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="quote-issue" class="form-label">What’s Going On?</label>
+            <textarea
+              id="quote-issue"
+              name="issue"
+              autocomplete="off"
+              aria-describedby="err-issue"
+              placeholder="Check engine light is on, rough idle at stoplights…"
+              class="form-input form-textarea"
+            ></textarea>
+            <p id="err-issue" class="field-error" hidden></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Quote Request</button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/gueros-logo.png"
+          alt="Gueros Mobile Service"
+          width="327"
+          height="360"
+          loading="lazy"
+          class="footer-logo"
+        >
+        <div translate="no">
+          <p class="footer-brand-name">Gueros</p>
+          <p class="footer-brand-sub">Mobile Service</p>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <a href="mailto:quotes@guerosmobileservice.com" class="footer-link">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>quotes@guerosmobileservice.com</span>
+        </a>
+        <a href="tel:7264375004" class="footer-link tabular">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>726-437-5004</span>
+        </a>
+        <p class="footer-area">Serving San Antonio &amp; Surrounding Areas up to 50 Miles</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="mobile-sticky-bar" role="region" aria-label="Quick contact actions">
+    <a href="sms:7264375004" class="btn btn-primary">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span>Text for Quote</span>
+    </a>
+    <a href="tel:7264375004" class="btn btn-secondary-light">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
